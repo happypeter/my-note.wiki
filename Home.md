@@ -26,6 +26,7 @@
 - 如何用 React 的思维来分拆界面
 - React 组件生命周期
 - props 和 state
+- jsx 是睿智非脑残
 - redux 实现单向数据流
 - 组件化开发
 - Webpack+Babel+npm 实现前端工程化
