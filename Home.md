@@ -7,6 +7,7 @@
 - 后端 API 配合前端 SPA
 - 为何选择 Nodejs+React 进行开发？
 - ES6 优势何在？
+- 案例展示 React PK jQuery
 - 国际上知名的相关技术 Web App 案例
 
 
