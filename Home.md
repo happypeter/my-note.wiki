@@ -29,6 +29,7 @@
 - jsx 是睿智非脑残
 - redux 实现单向数据流
 - 组件化开发
+- SPA 关键技术：React-router 前端路由
 - Webpack+Babel+npm 实现前端工程化
 
 ### 第四部分：大案例
