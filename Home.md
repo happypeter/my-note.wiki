@@ -1,17 +1,39 @@
 # Nodejs+React 培训大纲
 
 
-## 第一部分：
+## 第一部分：当代 Web App 技术架构
+
+- 前后端分离架构
+- 后端 API 配合前端 SPA
+- 为何选择 Nodejs+React 进行开发？
+- ES6 优势何在？
+- 国际上知名的相关技术 Web App 案例
 
 
+### 第二部分：动手制作后端 API
 
+- Nodejs 生态
+- 搭建 Expressjs 服务
+- 实现 RESTful API
+- Mongodb 和 Mongoose
+- 部署 API 到 Aliyun+Ubuntu+Nginx 环境
 
+### 第三部分：前端界面开发
 
+- 单页面应用为何越来越流行？
+- 使用 Axios 调用后台 API
+- 如何用 React 的思维来分拆界面
+- React 组件生命周期
 
+- 组件化开发
+- Webpack+Babel+npm 实现前端工程化
 
+### 第四部分：大案例
 
-
-
+- Clone 美团外卖
+- 使用 Socket.io 实现消息推送
+- 使用 Ant-Design 制作后台管理系统
+- 渐进式搜索效果的前后端实现
 
 ## 讲师介绍
 
